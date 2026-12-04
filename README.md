@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/80a161f5-c5fd-4901-8e9d-2b248e57319f
+
 🧾 Gerador de Orçamentos com PIX, QR Code e PDF
 
 Solução web standalone para montar, consultar e exportar orçamentos profissionais em segundos direto no navegador — sem mensalidade e sem depender de sistemas complexos.
